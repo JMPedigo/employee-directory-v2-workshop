@@ -14,6 +14,12 @@ const employees = [
 /* WARNING: this must remain the default export in order for the tests to work! */
 export default employees;
 
+export function addEmployee(name) {
+  const employee = { id: employees.length + 1, name };
+  employees.push(employee);
+  return employee;
+}
+
 export function getEmployees() {
   return employees;
 }
@@ -25,10 +31,4 @@ export function getEmployee(id) {
 export function getRandomEmployee() {
   const randomIndex = Math.floor(Math.random() * employees.length);
   return employees[randomIndex];
-}
-
-export function addEmployee(name) {
-  const employee = { id: employees.length + 1, name };
-  employees.push(employee);
-  return employee;
 }
