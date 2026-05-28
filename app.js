@@ -33,3 +33,9 @@ app.get("/employees/:id", (req, res) => {
 
   res.send(employee);
 });
+
+/** I need a catch-all error-handling middleware that sends status 500 for uncaught errors */
+
+app.use((err, req, res, next) => {
+  res.status(500).send("Sorry! Something went wrong :(");
+});
