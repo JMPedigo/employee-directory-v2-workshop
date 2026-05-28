@@ -4,7 +4,7 @@ import { getEmployee, getEmployees, getRandomEmployee } from "#db/employees";
 const app = express();
 export default app;
 
-import employeesRouter from "#api/employees-router";
+import employeesRouter from "#api/employees";
 
 app.use(express.json());
 
